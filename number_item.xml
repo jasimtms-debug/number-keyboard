@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ফাইলের নাম: number_item.xml -->
+<!-- এই file টা: app/src/main/res/layout/number_item.xml -->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="60dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_margin="4dp"
+    android:padding="10dp"
+    android:minWidth="120dp"
+    android:background="@drawable/bg_normal"
+    android:clickable="true"
+    android:focusable="true">
+
+    <TextView
+        android:id="@+id/indexText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="10sp"
+        android:textColor="#6b7280" />
+
+    <TextView
+        android:id="@+id/numberText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#D4521A"
+        android:letterSpacing="0.05" />
+
+    <TextView
+        android:id="@+id/doneIcon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✓"
+        android:textColor="#16a34a"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+</LinearLayout>

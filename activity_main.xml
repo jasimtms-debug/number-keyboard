@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ফাইলের নাম: activity_main.xml -->
+<!-- এই file টা: app/src/main/res/layout/activity_main.xml -->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FDF0EB"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⌨️"
+        android:textSize="60sp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="নম্বর কীবোর্ড"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#D4521A"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ইএএস এডভোকেসি অ্যাপের জন্য"
+        android:textSize="14sp"
+        android:textColor="#6b7280"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Step 1 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ধাপ ১: নম্বর যোগ করুন"
+        android:textSize="14sp"
+        android:textColor="#6b7280"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/addNumbersBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📊 Excel থেকে নম্বর যোগ করুন"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#D4521A"
+        android:padding="14dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Step 2 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ধাপ ২: Keyboard enable করুন"
+        android:textSize="14sp"
+        android:textColor="#6b7280"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/enableKeyboardBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚙️ Settings এ যান"
+        android:textColor="#D4521A"
+        android:backgroundTint="@android:color/white"
+        android:padding="14dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Step 3 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ধাপ ৩: Keyboard select করুন"
+        android:textSize="14sp"
+        android:textColor="#6b7280"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/selectKeyboardBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⌨️ নম্বর কীবোর্ড Select করুন"
+        android:textColor="#D4521A"
+        android:backgroundTint="@android:color/white"
+        android:padding="14dp" />
+
+</LinearLayout>

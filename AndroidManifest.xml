@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ফাইলের নাম: AndroidManifest.xml -->
+<!-- এই file টা: app/src/main/AndroidManifest.xml -->
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.numberboard.app">
+
+    <application
+        android:allowBackup="true"
+        android:label="নম্বর কীবোর্ড"
+        android:theme="@style/Theme.AppCompat.Light">
+
+        <!-- Main Activity - keyboard setup করার জন্য -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Number Editor Activity -->
+        <activity
+            android:name=".NumberEditorActivity"
+            android:exported="false"
+            android:label="নম্বর যোগ করুন"
+            android:windowSoftInputMode="stateHidden" />
+
+        <!-- Keyboard Service -->
+        <service
+            android:name=".NumberKeyboardService"
+            android:exported="true"
+            android:label="নম্বর কীবোর্ড"
+            android:permission="android.permission.BIND_INPUT_METHOD">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/method" />
+        </service>
+
+    </application>
+</manifest>
